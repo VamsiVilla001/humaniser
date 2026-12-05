@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Engine environment, model cache, database (holds your paragraphs), adapters, logs. Keep the setup script.
+humanizer/.venv/
+humanizer/engine_data/*
+!humanizer/engine_data/setup_env.sh
+
+# Personal documents stay on this PC: assignments, question papers, notes, writing samples, drafts.
+# The folders exist in the repo (.gitkeep) so the layout works after cloning.
+output/*
+reference/*
+gen_md/*
+!output/.gitkeep
+!reference/.gitkeep
+!gen_md/.gitkeep
+
+# Secrets
+*.key
+.env
+secrets/
+jev.txt
